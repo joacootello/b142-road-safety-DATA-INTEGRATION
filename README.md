@@ -8,7 +8,7 @@ GH1045157
 This project joints UK road collision, casualty and bank holiday data.
 Cleaned the data with PySpark, then saved it in Parquet and answer three questions with SQL:
 
-1. At what time and which day do most collusions happen?
+1. At what time and which day do most collisions happen?
 2. Which speed limit are injuries most serious?
 3. Are there more collisions on bank holidays than normal days?
 
