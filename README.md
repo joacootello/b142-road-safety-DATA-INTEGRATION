@@ -5,7 +5,7 @@ Joaquin Tello Alvarado
 GH1045157
 
 ## Overview
-This project joints UK road collision, casualty and bank holiday data.
+This project joins UK road collision, casualty and bank holiday data.
 Cleaned the data with PySpark, then saved it in Parquet and answer three questions with SQL:
 
 1. At what time and which day do most collisions happen?
